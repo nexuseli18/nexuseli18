@@ -22,7 +22,7 @@ Ph.D. student at [University of Hawaiʻi at Mānoa](https://ece.hawaii.edu/home/
 [![email](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:sparkar@hawaii.edu) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?&logo=linkedin&logoColor=white)](https://linkedin.com/in/saurabhparkar25)
 [![Website](https://img.shields.io/badge/Website-222222?&logo=google-chrome&logoColor=white)](https://your-website.com)
-[![Resume](https://img.shields.io/badge/CV-red?&logo=readthedocs&logoColor=white)](files/SaurabhParkar_CV.pdf)
+[![Resume](https://img.shields.io/badge/CV-red?&logo=readthedocs&logoColor=white)](https://github.com/srparkar/SaurabhParkar_CV/blob/main/files/SaurabhParkar_CV.pdf)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-4310-1002)
 
 ## 📊 GitHub Stats:
